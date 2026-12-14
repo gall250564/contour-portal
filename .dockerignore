@@ -1,0 +1,13 @@
+runtime/
+__pycache__/
+*.pyc
+.env
+.git/
+.gitignore
+Запустить.cmd
+AGENTS.md
+brief.txt
+API.txt
+Проверки.txt
+README.txt
+REPORT.txt
