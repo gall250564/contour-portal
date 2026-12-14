@@ -25,6 +25,7 @@ def main():
         print("Введите учебный пароль дважды, дождитесь запуска сервера и нажмите Ctrl+C.")
         print("Затем запустите: docker compose up -d")
         raise SystemExit(1)
+    server.PortalServer = DockerPortalServer
     server.main()
 
 
